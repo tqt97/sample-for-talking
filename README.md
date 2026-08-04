@@ -17,10 +17,6 @@ Case study xuyên suốt: **giỏ hàng và thanh toán đơn hàng**.
 | Level 1 | `if/elseif` khởi tạo payment | `PaymentMethodFactory` | Factory |
 | Level 2 | `if/elseif` tính giảm giá | `DiscountStrategy` | Strategy |
 
-## Tài liệu live talk
-
-Mở [`LIVE-CODE-GUIDE.md`](LIVE-CODE-GUIDE.md) để sử dụng tài liệu tổng hợp khi seminar. File chứa lời dẫn, phân tích đúng/sai, ưu nhược điểm, code before/after đầy đủ, câu hỏi tương tác và các điểm chốt cho cả ba level.
-
 ## Chạy nhanh
 
 ```bash
